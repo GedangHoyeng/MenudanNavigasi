@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nav_home" android:title="Home"/>
+
+    <item android:id="@+id/nav_search" android:title="Search" android:icon="@drawable/ic_search"/>
+
+    <item android:id="@+id/nav_time" android:title="Time" android:icon="@drawable/ic_time"/>
+
+    <item android:id="@+id/nav_date" android:title="Date" android:icon="@drawable/ic_date"/>
+
+    <item android:id="@+id/nav_account" android:title="Account" android:icon="@drawable/ic_account"/>
+
+    <item android:id="@+id/nav_favorite" android:title="Favorite" android:icon="@drawable/ic_favorite"/>
+
+    <item android:id="@+id/nav_profile" android:title="Profile"/>
+
+    <item android:id="@+id/nav_logout" android:title="Logout"/>
+
+</menu>
